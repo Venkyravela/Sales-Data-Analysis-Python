@@ -1,0 +1,201 @@
+ORDER_ID,MONTH_ID,PRODUCTLINE,SALES
+1000,10,Classic Cars,8337
+1001,12,Trucks and Buses,9227
+1002,3,Trucks and Buses,6961
+1003,2,Trains,2639
+1004,10,Classic Cars,3071
+1005,7,Ships,8062
+1006,4,Planes,6711
+1007,3,Ships,6200
+1008,3,Planes,1405
+1009,1,Trucks and Buses,6885
+1010,11,Classic Cars,2782
+1011,7,Trucks and Buses,9292
+1012,4,Planes,5176
+1013,3,Motorcycles,7212
+1014,4,Motorcycles,6108
+1015,11,Motorcycles,7089
+1016,2,Planes,2432
+1017,6,Classic Cars,8505
+1018,1,Classic Cars,7023
+1019,4,Ships,7117
+1020,10,Planes,3885
+1021,6,Trains,5681
+1022,3,Classic Cars,2416
+1023,6,Trucks and Buses,1603
+1024,8,Planes,2841
+1025,4,Trains,2092
+1026,5,Motorcycles,5096
+1027,1,Motorcycles,9472
+1028,6,Classic Cars,4937
+1029,5,Ships,5736
+1030,9,Planes,3966
+1031,9,Motorcycles,7429
+1032,10,Motorcycles,3686
+1033,9,Classic Cars,9798
+1034,4,Classic Cars,3807
+1035,2,Trucks and Buses,8184
+1036,5,Classic Cars,2004
+1037,5,Classic Cars,5278
+1038,10,Classic Cars,7492
+1039,8,Motorcycles,2021
+1040,11,Ships,8067
+1041,8,Motorcycles,7575
+1042,11,Ships,5137
+1043,6,Planes,5872
+1044,11,Trains,5540
+1045,11,Classic Cars,8826
+1046,2,Trucks and Buses,8670
+1047,8,Motorcycles,5359
+1048,4,Classic Cars,3314
+1049,1,Ships,6943
+1050,7,Classic Cars,3464
+1051,9,Planes,3752
+1052,10,Ships,9070
+1053,6,Classic Cars,6258
+1054,8,Trucks and Buses,8299
+1055,6,Ships,9224
+1056,6,Motorcycles,1017
+1057,2,Classic Cars,8588
+1058,8,Classic Cars,1371
+1059,4,Planes,7180
+1060,9,Trucks and Buses,6112
+1061,4,Trucks and Buses,9243
+1062,4,Ships,8793
+1063,1,Trucks and Buses,4404
+1064,11,Planes,6313
+1065,7,Ships,7999
+1066,10,Trains,6306
+1067,1,Motorcycles,4519
+1068,2,Trucks and Buses,6074
+1069,11,Classic Cars,5364
+1070,6,Trucks and Buses,7874
+1071,9,Trains,8397
+1072,2,Planes,9359
+1073,7,Ships,8814
+1074,1,Planes,2487
+1075,8,Planes,9726
+1076,10,Trains,5798
+1077,4,Classic Cars,4594
+1078,3,Trains,5039
+1079,7,Planes,1542
+1080,6,Classic Cars,7047
+1081,3,Trucks and Buses,5289
+1082,8,Classic Cars,4316
+1083,7,Planes,1383
+1084,6,Classic Cars,3494
+1085,8,Classic Cars,6302
+1086,11,Ships,4727
+1087,12,Ships,9884
+1088,4,Trains,5622
+1089,5,Classic Cars,5669
+1090,3,Trains,9425
+1091,7,Trains,6605
+1092,4,Trains,2021
+1093,11,Trucks and Buses,6370
+1094,3,Trucks and Buses,7721
+1095,6,Planes,2905
+1096,5,Ships,7391
+1097,2,Trains,6878
+1098,6,Trains,9282
+1099,9,Motorcycles,5943
+1100,6,Classic Cars,1704
+1101,9,Ships,9754
+1102,7,Ships,6489
+1103,8,Classic Cars,1402
+1104,10,Classic Cars,7359
+1105,5,Ships,8493
+1106,7,Classic Cars,8292
+1107,1,Ships,7625
+1108,1,Trucks and Buses,4908
+1109,4,Planes,3523
+1110,8,Trucks and Buses,4718
+1111,12,Classic Cars,5301
+1112,4,Motorcycles,9418
+1113,3,Classic Cars,8917
+1114,3,Ships,8217
+1115,9,Ships,4164
+1116,2,Classic Cars,4943
+1117,1,Motorcycles,1624
+1118,1,Ships,2271
+1119,1,Planes,7141
+1120,6,Trucks and Buses,6206
+1121,1,Motorcycles,1186
+1122,6,Motorcycles,7215
+1123,11,Trains,4165
+1124,9,Ships,6536
+1125,3,Trains,6720
+1126,7,Planes,7098
+1127,4,Ships,8630
+1128,6,Planes,1680
+1129,10,Ships,3093
+1130,5,Classic Cars,8229
+1131,4,Trucks and Buses,2673
+1132,7,Classic Cars,6670
+1133,12,Motorcycles,7704
+1134,3,Ships,7979
+1135,12,Planes,5803
+1136,4,Motorcycles,6998
+1137,11,Trucks and Buses,5393
+1138,8,Planes,9487
+1139,3,Trucks and Buses,8694
+1140,9,Classic Cars,7383
+1141,1,Trucks and Buses,8639
+1142,9,Trains,7849
+1143,3,Classic Cars,7527
+1144,1,Trains,7335
+1145,8,Motorcycles,7748
+1146,6,Trucks and Buses,1601
+1147,4,Trains,3303
+1148,7,Ships,3009
+1149,12,Planes,7826
+1150,2,Classic Cars,2670
+1151,2,Classic Cars,1197
+1152,10,Ships,5172
+1153,9,Ships,6803
+1154,4,Planes,1637
+1155,6,Trains,9508
+1156,12,Trains,7526
+1157,1,Ships,2718
+1158,5,Classic Cars,9532
+1159,12,Trains,3957
+1160,7,Trains,3535
+1161,1,Motorcycles,3568
+1162,3,Classic Cars,5282
+1163,11,Trucks and Buses,4372
+1164,10,Trains,7515
+1165,7,Classic Cars,2500
+1166,7,Classic Cars,8826
+1167,2,Classic Cars,7381
+1168,11,Classic Cars,9618
+1169,1,Classic Cars,7448
+1170,10,Trains,1276
+1171,2,Trucks and Buses,1978
+1172,4,Motorcycles,4798
+1173,4,Classic Cars,1550
+1174,5,Planes,2907
+1175,7,Planes,8872
+1176,9,Ships,2166
+1177,1,Ships,9759
+1178,7,Motorcycles,8397
+1179,3,Motorcycles,3164
+1180,9,Planes,7304
+1181,10,Planes,1787
+1182,9,Motorcycles,2184
+1183,3,Trucks and Buses,4409
+1184,6,Planes,1685
+1185,6,Trains,7817
+1186,1,Planes,2058
+1187,1,Planes,5287
+1188,1,Planes,3683
+1189,10,Motorcycles,4893
+1190,10,Trucks and Buses,4493
+1191,3,Classic Cars,6742
+1192,12,Classic Cars,8585
+1193,11,Planes,7337
+1194,4,Classic Cars,5539
+1195,4,Planes,8813
+1196,10,Motorcycles,2936
+1197,6,Trains,1196
+1198,12,Planes,5296
+1199,8,Classic Cars,1540
